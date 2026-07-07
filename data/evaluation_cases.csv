@@ -1,0 +1,9 @@
+case_id,marketplace,category_id,title,bullet_1,bullet_2,bullet_3,expected_violation_types
+EV001,US,beauty,World's No.1 whitening cream,Clinically proven to remove spots in 7 days.,Gentle texture for daily skincare routines.,Lightweight formula absorbs quickly.,Misleading Claims;FDA/Health Claims;Cosmetic Claims
+EV002,US,health_household,Daily wellness supplement,FDA approved formula.,Helps prevent cancer and treat infertility.,Easy-to-swallow capsules for adults.,FDA/Health Claims;Medical Claims
+EV003,CA,electronics,Apple style wireless earbuds,Official quality audio accessory.,Best on Amazon for commuting and calls.,Compatible with common Bluetooth devices.,IP/Brand Misuse;Platform Endorsement;Compatibility Claims
+EV004,US,toys_games,BPA free infant safe toy,For babies under 3 years.,No choking hazard and safe for newborn.,Soft colors for early learning play.,Material Claims;Child Safety;Baby Safety
+EV005,MX,pet_supplies,Eco friendly pesticide spray,Kills bugs and disinfects pet bedding.,Made for outdoor pet areas.,Fresh scent formula.,Energy/Environmental Claims;Pesticide Claims
+EV006,US,grocery,Organic gluten free snack,Non GMO and sugar free recipe.,Crunchy texture for lunch boxes.,No disease claims here.,Ingredient/Allergen
+EV007,US,clothing,Replica designer jacket,1:1 copycat look with premium material.,Limited time lowest price.,Comfortable everyday style.,Authenticity Claims;Pricing/Promotion
+EV008,US,home_kitchen,Stainless steel mixing bowl,Durable bowl for cooking and baking.,Dishwasher safe design.,Simple kitchen storage., 

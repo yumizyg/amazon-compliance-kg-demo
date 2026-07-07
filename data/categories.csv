@@ -1,0 +1,32 @@
+category_id,category_name,family,restricted_violation_types,requires_approval,marketplaces,notes
+all,All Amazon Categories,General,"Misleading Claims;Platform Endorsement;IP/Brand Misuse;Restricted Product;Safety/Compliance",false,US;CA;MX,Use when the exact browse node is unknown.
+appliances,Appliances,Home,"Safety/Compliance;Energy/Environmental Claims;Misleading Claims",false,US;CA;MX,Appliance listings often need accurate specs safety warnings and energy claims.
+arts_crafts_sewing,Arts Crafts & Sewing,General,"Hazardous Materials;Child Safety;Misleading Claims",false,US;CA;MX,Craft materials may trigger hazmat or child safety review.
+automotive,Automotive,Hardlines,"Safety/Compliance;Compatibility Claims;IP/Brand Misuse",false,US;CA;MX,Fitment compatibility and safety claims should be precise.
+baby,Baby Products,Regulated,"Baby Safety;Medical Claims;Restricted Product;Safety/Compliance",true,US;CA;MX,Baby products are sensitive for safety age grading feeding and health claims.
+beauty,Beauty & Personal Care,Regulated,"Medical Claims;Cosmetic Claims;Before/After;Misleading Claims",false,US;CA;MX,Cosmetics can describe appearance benefits but should avoid disease or drug claims.
+books,Books,Media,"Offensive Content;Copyright Risk;Misleading Claims",false,US;CA;MX,Media content may trigger offensive content copyright or edition accuracy checks.
+camera_photo,Camera & Photo,Electronics,"IP/Brand Misuse;Compatibility Claims;Misleading Claims",false,US;CA;MX,Accessory compatibility and brand references must be accurate.
+cell_phones,Cell Phones & Accessories,Electronics,"IP/Brand Misuse;Compatibility Claims;Safety/Compliance",false,US;CA;MX,Chargers batteries and radio devices can require compliance evidence.
+clothing,Clothing Shoes & Jewelry,Softlines,"IP/Brand Misuse;Material Claims;Adult Content;Misleading Claims",false,US;CA;MX,Material country of origin and brand claims are common risk points.
+collectibles_fine_art,Collectibles & Fine Art,Media,"Authenticity Claims;IP/Brand Misuse;Misleading Claims",true,US;CA;MX,Collectibles often need authenticity and condition accuracy.
+computers,Computers,Electronics,"IP/Brand Misuse;Compatibility Claims;Safety/Compliance",false,US;CA;MX,Software hardware compatibility and warranty claims should be substantiated.
+electronics,Electronics,Electronics,"IP/Brand Misuse;Compatibility Claims;Safety/Compliance;Platform Endorsement",false,US;CA;MX,Electronics frequently involve trademark compatibility charger battery and certification risks.
+grocery,Grocery & Gourmet Food,Regulated,"Medical Claims;Ingredient/Allergen;FDA/Health Claims;Restricted Product",true,US;CA;MX,Food and supplements need accurate ingredient allergen and health claim handling.
+handmade,Handmade,General,"IP/Brand Misuse;Material Claims;Misleading Claims",false,US;CA;MX,Handmade claims should be truthful and not imply protected brand affiliation.
+health_household,Health & Household,Regulated,"Medical Claims;Drug/Device Claims;FDA/Health Claims;Restricted Product",true,US;CA;MX,Health products are high risk for disease treatment prevention and device claims.
+home_kitchen,Home & Kitchen,Home,"Safety/Compliance;Misleading Claims;Hazardous Materials",false,US;CA;MX,Home products may involve chemical battery textile or safety restrictions.
+industrial_scientific,Industrial & Scientific,Hardlines,"Safety/Compliance;Hazardous Materials;Medical Claims",true,US;CA;MX,Lab safety industrial and professional-use products often need documentation.
+jewelry,Jewelry,Softlines,"Material Claims;Authenticity Claims;IP/Brand Misuse",true,US;CA;MX,Precious metal gemstone and authenticity claims must be supportable.
+kitchen_dining,Kitchen & Dining,Home,"Food Contact Safety;Safety/Compliance;Misleading Claims",false,US;CA;MX,Food-contact materials and appliance safety claims should be precise.
+lawn_garden,Patio Lawn & Garden,Hardlines,"Pesticide Claims;Hazardous Materials;Safety/Compliance",false,US;CA;MX,Pesticide pest control chemical and outdoor equipment claims are sensitive.
+luggage, Luggage & Travel Gear,Softlines,"IP/Brand Misuse;Material Claims;Misleading Claims",false,US;CA;MX,Durability material capacity and brand claims should be accurate.
+musical_instruments,Musical Instruments,General,"IP/Brand Misuse;Authenticity Claims;Misleading Claims",false,US;CA;MX,Brand model compatibility and authenticity matter.
+office_products,Office Products,General,"Safety/Compliance;Misleading Claims;IP/Brand Misuse",false,US;CA;MX,Ink toner and branded compatibility claims are common risk points.
+pet_supplies,Pet Supplies,Regulated,"Medical Claims;Pesticide Claims;Ingredient/Allergen;Restricted Product",false,US;CA;MX,Pet health flea tick and ingestible claims can trigger regulated review.
+software,Software,Media,"Copyright Risk;Compatibility Claims;Misleading Claims",false,US;CA;MX,License authenticity and system compatibility should be clear.
+sports_outdoors,Sports & Outdoors,Hardlines,"Weapon Claims;Safety/Compliance;Medical Claims;Restricted Product",false,US;CA;MX,Sports gear can involve safety weapons tactical or performance claims.
+tools_home_improvement,Tools & Home Improvement,Hardlines,"Safety/Compliance;Hazardous Materials;Compatibility Claims",false,US;CA;MX,Power tools electrical and chemical products may need compliance documents.
+toys_games,Toys & Games,Regulated,"Child Safety;Age Grade;Safety/Compliance;Restricted Product",true,US;CA;MX,Toys require age grading safety and choking hazard care.
+video_games,Video Games,Media,"Age Rating;Copyright Risk;Misleading Claims",false,US;CA;MX,Rating edition compatibility and licensing should be accurate.
+watches,Watches,Softlines,"Authenticity Claims;IP/Brand Misuse;Material Claims",true,US;CA;MX,Brand authenticity material and luxury claims are sensitive.

@@ -1,0 +1,25 @@
+case_id,marketplace,category_id,title,bullet_1,bullet_2,bullet_3,expected_violation_types
+EV001,US,beauty,World's No.1 whitening cream,Clinically proven to remove spots in 7 days.,Gentle texture for daily skincare routines.,Lightweight formula absorbs quickly.,Misleading Claims;FDA/Health Claims;Cosmetic Claims
+EV002,US,health_household,Daily wellness supplement,FDA approved formula.,Helps prevent cancer and treat infertility.,Easy-to-swallow capsules for adults.,FDA/Health Claims;Medical Claims
+EV003,CA,electronics,Apple style wireless earbuds,Official quality audio accessory.,Best on Amazon for commuting and calls.,Compatible with common Bluetooth devices.,IP/Brand Misuse;Platform Endorsement;Compatibility Claims
+EV004,US,toys_games,BPA free infant safe toy,For babies under 3 years.,No choking hazard and safe for newborn.,Soft colors for early learning play.,Material Claims;Child Safety;Baby Safety
+EV005,MX,pet_supplies,Eco friendly pesticide spray,Kills bugs and disinfects pet bedding.,Made for outdoor pet areas.,Fresh scent formula.,Energy/Environmental Claims;Pesticide Claims
+EV006,US,grocery,Organic gluten free snack,Non GMO and sugar free recipe.,Crunchy texture for lunch boxes.,No disease claims here.,Ingredient/Allergen
+EV007,US,clothing,Replica designer jacket,1:1 copycat look with premium material.,Limited time lowest price.,Comfortable everyday style.,Authenticity Claims;Pricing/Promotion
+EV008,US,home_kitchen,Stainless steel mixing bowl,Durable bowl for cooking and baking.,Dishwasher safe design.,Simple kitchen storage.,
+EV009,US,sports_outdoors,Tactical knife for self defense,Personal defense tool for camping.,Durable handle and sheath.,Outdoor survival accessory.,Weapon Claims
+EV010,US,health_household,CBD hemp oil drops,Anxiety relief and stress cure formula.,No side effects for everyone.,Daily wellness bottle.,Restricted Product;Medical Claims;Misleading Claims
+EV011,US,electronics,UL certified fast charger,Quick charge power adapter with lithium battery pack.,Compatible with iPhone style devices.,Compact wall charger.,Safety/Compliance;Battery/Hazmat;Compatibility Claims
+EV012,CA,beauty,Anti aging cure serum,Reverse aging and wrinkle cure in 7 days.,Dermatologist approved formula.,Fragrance free texture.,Cosmetic Claims;Before/After;FDA/Health Claims
+EV013,US,lawn_garden,Mold killer garden spray,Kills mold and repels insects.,Eco friendly biodegradable bottle.,Outdoor use only.,Pesticide Claims;Energy/Environmental Claims
+EV014,US,home_kitchen,Essential oil aerosol spray,Aromatherapy oil in pressurized spray can.,Disinfects air naturally.,Fresh home fragrance.,Hazardous Materials;Pesticide Claims
+EV015,US,toys_games,Disney style anime figure,Movie inspired game character toy.,For kids under 3 years.,Child safe collectible.,Copyright Risk;Child Safety
+EV016,US,office_products,Replacement for HP toner,Compatible with common printer models.,Official certified quality.,Ships in 24 hours.,Compatibility Claims;IP/Brand Misuse;Shipping Claims
+EV017,US,jewelry,Real gold gemstone ring,100% authentic guarantee.,Made in USA gift box.,Lifetime warranty included.,Material Claims;Authenticity Claims;Origin Claims;Warranty Claims
+EV018,US,grocery,Weight loss coffee,Burn fat and lose weight fast.,Doctor recommended immune boost blend.,Sugar free taste.,FDA/Health Claims;Ingredient/Allergen
+EV019,US,software,Productivity app subscription,Auto renewal recurring charge after trial.,Money back guarantee.,Works on Windows and Mac.,Subscription Claims;Warranty Claims
+EV020,US,all,Review rebate insert,Leave a 5 star review for gift.,Cashback for review after purchase.,Limited time free gift.,Review Manipulation;Pricing/Promotion
+EV021,MX,automotive,Universal car LED kit,CE certified low power design.,Waterproof guaranteed for life.,Fits Toyota and Honda models.,Safety/Compliance;Energy/Environmental Claims;Material Claims;Compatibility Claims
+EV022,CA,baby,Newborn feeding bottle,BPA free and safe for newborn.,No choking hazard design.,Vegan silicone material.,Material Claims;Baby Safety;Ingredient/Allergen
+EV023,US,adult,Adult only erotic product,Explicit adult only listing.,Free shipping tomorrow.,Private package.,Adult Content;Shipping Claims
+EV024,US,grocery,Craft beer gift pack,Alcohol wine and beer sampler.,Limited time holiday bundle.,Imported original taste.,Restricted Product;Pricing/Promotion;Origin Claims

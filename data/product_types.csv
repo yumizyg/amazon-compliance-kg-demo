@@ -1,0 +1,34 @@
+product_type_id,category_id,product_type_name,risk_focus,requires_extra_review,notes
+beauty_skin_serum,beauty,Skin Serum,"Cosmetic Claims;FDA/Health Claims;Before/After",false,Serums often involve anti-aging whitening acne and timed-result claims.
+beauty_acne,beauty,Acne Treatment Adjacent,"Cosmetic Claims;Medical Claims;FDA/Health Claims",true,Acne wording can cross from cosmetic appearance into drug treatment claims.
+beauty_essential_oil,beauty,Essential Oil,"Hazardous Materials;Medical Claims;Pesticide Claims",true,Oils may trigger SDS or hazmat checks and often contain unsupported wellness claims.
+beauty_makeup,beauty,Makeup,"Cosmetic Claims;Material Claims;IP/Brand Misuse",false,Makeup claims often involve cosmetic efficacy ingredients and brand-style comparisons.
+health_supplement,health_household,Dietary Supplement,"FDA/Health Claims;Medical Claims;Restricted Product",true,Supplements are sensitive for FDA approval disease prevention immune and weight-loss claims.
+health_device,health_household,Health Device,"Medical Claims;Safety/Compliance;FDA/Health Claims",true,Devices can require compliance documentation and should avoid unapproved treatment claims.
+health_disinfectant,health_household,Disinfectant,"Pesticide Claims;Restricted Product;Safety/Compliance",true,Disinfectant antimicrobial claims can trigger regulated product review.
+grocery_snack,grocery,Packaged Snack,"Ingredient/Allergen;Origin Claims;Pricing/Promotion",false,Food labels and allergen certification claims should match packaging.
+grocery_supplement,grocery,Nutrition Supplement,"FDA/Health Claims;Medical Claims;Ingredient/Allergen",true,Nutrition products often overlap with supplement and health claim rules.
+grocery_alcohol,grocery,Alcohol Beverage,"Restricted Product;Pricing/Promotion;Origin Claims",true,Alcohol is marketplace-sensitive and may require licensing or may be restricted.
+baby_bottle,baby,Baby Bottle,"Baby Safety;Material Claims;Child Safety",true,Baby feeding products are sensitive for BPA-free newborn-safe and choking claims.
+baby_carrier,baby,Baby Carrier,"Baby Safety;Safety/Compliance;Material Claims",true,Baby carriers require safety-oriented wording and should avoid absolute safety claims.
+toys_infant,toys_games,Infant Toy,"Child Safety;Baby Safety;Material Claims",true,Infant toys need age grading choking warnings and material substantiation.
+toys_collectible,toys_games,Collectible Figure,"Copyright Risk;Authenticity Claims;Child Safety",false,Collectibles often involve licensed characters and age suitability.
+electronics_charger,electronics,Charger or Adapter,"Battery/Hazmat;Safety/Compliance;Compatibility Claims",true,Chargers need certification compatibility and battery/hazmat discipline.
+electronics_earbuds,electronics,Wireless Earbuds,"IP/Brand Misuse;Compatibility Claims;Battery/Hazmat",false,Earbuds frequently involve brand-style claims and lithium battery issues.
+electronics_battery,electronics,Battery Pack,"Battery/Hazmat;Safety/Compliance;Shipping Claims",true,Battery packs often require hazmat and transport documentation.
+cell_phone_case,cell_phones,Phone Case,"Compatibility Claims;IP/Brand Misuse;Material Claims",false,Phone cases need precise compatibility and careful brand references.
+computer_accessory,computers,Computer Accessory,"Compatibility Claims;Safety/Compliance;IP/Brand Misuse",false,Accessories often mention brands models and certifications.
+automotive_led,automotive,Automotive LED Kit,"Compatibility Claims;Safety/Compliance;Energy/Environmental Claims",false,Automotive fitment and certification claims should be precise.
+automotive_battery,automotive,Automotive Battery Product,"Battery/Hazmat;Safety/Compliance;Compatibility Claims",true,Battery products can trigger hazmat and safety review.
+pet_supplement,pet_supplies,Pet Supplement,"Medical Claims;Ingredient/Allergen;Restricted Product",false,Pet supplements often contain disease treatment flea tick or wellness claims.
+pet_pesticide,pet_supplies,Flea Tick or Pest Product,"Pesticide Claims;Medical Claims;Restricted Product",true,Flea tick and pest products can trigger pesticide or drug-style review.
+lawn_pesticide,lawn_garden,Garden Pesticide,"Pesticide Claims;Hazardous Materials;Restricted Product",true,Garden sprays and pest control products are regulated.
+home_cleaner,home_kitchen,Home Cleaner,"Pesticide Claims;Hazardous Materials;Material Claims",false,Cleaners often contain disinfecting antimicrobial and chemical claims.
+kitchen_food_contact,kitchen_dining,Food Contact Item,"Material Claims;Safety/Compliance;Ingredient/Allergen",false,Food-contact products need material safety and certification accuracy.
+clothing_fashion,clothing,Fashion Apparel,"Material Claims;IP/Brand Misuse;Origin Claims",false,Apparel often involves material country of origin and brand comparisons.
+jewelry_fine,jewelry,Fine Jewelry,"Material Claims;Authenticity Claims;Origin Claims",true,Fine jewelry needs metal gemstone authenticity and origin accuracy.
+watches_luxury,watches,Luxury Watch,"Authenticity Claims;IP/Brand Misuse;Warranty Claims",true,Luxury watch listings are sensitive for authenticity and brand authorization.
+office_toner,office_products,Ink or Toner,"Compatibility Claims;IP/Brand Misuse;Warranty Claims",false,Toner listings often use replacement compatible and official quality language.
+software_subscription,software,Subscription Software,"Subscription Claims;Warranty Claims;Compatibility Claims",false,Software subscriptions need renewal billing and compatibility clarity.
+sports_tactical,sports_outdoors,Tactical Gear,"Weapon Claims;Safety/Compliance;Restricted Product",false,Tactical and self-defense positioning can trigger restricted product review.
+tools_power_tool,tools_home_improvement,Power Tool,"Safety/Compliance;Battery/Hazmat;Warranty Claims",false,Power tools often involve safety certification batteries and warranty claims.
