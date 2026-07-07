@@ -67,13 +67,21 @@ def extract_entities(text: str, category_name: str, api_key_override: str | None
         "平台背书、侵权品牌暗示、儿童安全、危险品、农药/消毒、食品过敏原、环保和认证宣称。"
         "只返回 JSON，格式为："
         '{"entities":[{"text":"...","risk":"...","reason":"...","suggestion":"..."}]}。\n'
+        "Important: return strict valid JSON. Do not use unescaped double quotes inside string values. "
+        "If you mention quoted phrases, use Chinese quotation marks or single quotes.\n"
         f"Amazon 类目：{category_name}\n"
         f"广告文案：{text}"
     )
     payload = {
         "model": config.model,
         "messages": [
-            {"role": "system", "content": "你只输出 JSON，不输出额外解释。"},
+            {
+                "role": "system",
+                "content": (
+                    "Only output strict valid JSON. Do not output markdown or explanations. "
+                    "Escape all double quotes inside string values."
+                ),
+            },
             {"role": "user", "content": prompt},
         ],
         "temperature": 0.1,
@@ -100,18 +108,31 @@ def extract_entities(text: str, category_name: str, api_key_override: str | None
 
 
 def parse_entities(content: str) -> list[dict[str, str]]:
+    cleaned = _clean_json_content(content)
     try:
-        cleaned = content.strip()
-        if cleaned.startswith("```"):
-            cleaned = cleaned.strip("`")
-            cleaned = cleaned.removeprefix("json").strip()
         data = json.loads(cleaned)
     except json.JSONDecodeError:
-        return []
+        return _parse_entities_lenient(cleaned)
 
     entities = data.get("entities", [])
     if not isinstance(entities, list):
         return []
+    return _normalize_entities(entities)
+
+
+def _clean_json_content(content: str) -> str:
+    cleaned = content.strip()
+    if cleaned.startswith("```"):
+        cleaned = cleaned.strip("`")
+        cleaned = cleaned.removeprefix("json").strip()
+    json_start = cleaned.find("{")
+    json_end = cleaned.rfind("}")
+    if 0 <= json_start < json_end:
+        cleaned = cleaned[json_start : json_end + 1]
+    return cleaned
+
+
+def _normalize_entities(entities: list) -> list[dict[str, str]]:
     normalized = []
     for item in entities:
         if not isinstance(item, dict):
@@ -125,6 +146,84 @@ def parse_entities(content: str) -> list[dict[str, str]]:
             }
         )
     return [item for item in normalized if item["text"] or item["risk"]]
+
+
+def _parse_entities_lenient(content: str) -> list[dict[str, str]]:
+    """Best-effort parser for LLM JSON with unescaped quotes inside values."""
+    array_start = content.find("[")
+    array_end = content.rfind("]")
+    if array_start < 0 or array_end <= array_start:
+        return []
+
+    entities: list[dict[str, str]] = []
+    for chunk in _extract_object_chunks(content[array_start + 1 : array_end]):
+        entity = {
+            "text": _field_before_next_key(chunk, "text", "risk"),
+            "risk": _field_before_next_key(chunk, "risk", "reason"),
+            "reason": _field_before_next_key(chunk, "reason", "suggestion"),
+            "suggestion": _field_until_object_end(chunk, "suggestion"),
+        }
+        if entity["text"] or entity["risk"]:
+            entities.append(entity)
+    return _normalize_entities(entities)
+
+
+def _extract_object_chunks(text: str) -> list[str]:
+    chunks: list[str] = []
+    depth = 0
+    start: int | None = None
+    for index, char in enumerate(text):
+        if char == "{":
+            if depth == 0:
+                start = index
+            depth += 1
+        elif char == "}":
+            depth -= 1
+            if depth == 0 and start is not None:
+                chunks.append(text[start : index + 1])
+                start = None
+    return chunks
+
+
+def _field_before_next_key(chunk: str, key: str, next_key: str) -> str:
+    start = _field_value_start(chunk, key)
+    if start < 0:
+        return ""
+    next_marker = f'"{next_key}"'
+    end = chunk.find(next_marker, start)
+    if end < 0:
+        return _trim_jsonish_value(chunk[start:])
+    return _trim_jsonish_value(chunk[start:end])
+
+
+def _field_until_object_end(chunk: str, key: str) -> str:
+    start = _field_value_start(chunk, key)
+    if start < 0:
+        return ""
+    return _trim_jsonish_value(chunk[start:].rstrip("}"))
+
+
+def _field_value_start(chunk: str, key: str) -> int:
+    marker = f'"{key}"'
+    key_pos = chunk.find(marker)
+    if key_pos < 0:
+        return -1
+    colon_pos = chunk.find(":", key_pos + len(marker))
+    if colon_pos < 0:
+        return -1
+    value_start = colon_pos + 1
+    while value_start < len(chunk) and chunk[value_start].isspace():
+        value_start += 1
+    return value_start
+
+
+def _trim_jsonish_value(value: str) -> str:
+    cleaned = value.strip().rstrip(",").strip()
+    if cleaned.startswith('"'):
+        cleaned = cleaned[1:]
+    if cleaned.endswith('"'):
+        cleaned = cleaned[:-1]
+    return cleaned.replace('\\"', '"').strip()
 
 
 def _post_chat_completion(endpoint: str, payload: dict, headers: dict) -> requests.Response:
